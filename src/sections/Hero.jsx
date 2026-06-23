@@ -18,6 +18,7 @@ export function Hero() {
         alignItems: 'center',
         paddingTop: '96px',
         paddingBottom: '80px',
+        position: 'relative',
       }}
     >
       <div className="container">

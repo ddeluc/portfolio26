@@ -1,5 +1,4 @@
 import { motion } from 'framer-motion'
-import { ResumeChat } from '../components/ResumeChat'
 
 const stats = [
   { value: '3+', label: 'Years Experience' },
@@ -172,26 +171,6 @@ export function About() {
           </motion.div>
         </div>
 
-        {/* AI Resume Assistant */}
-        <motion.div
-          {...fadeInUp}
-          transition={{ delay: 0.2, duration: 0.55 }}
-          style={{ marginTop: '3rem' }}
-        >
-          <p
-            style={{
-              fontSize: '0.75rem',
-              fontWeight: 600,
-              letterSpacing: '0.12em',
-              textTransform: 'uppercase',
-              color: 'var(--color-accent)',
-              marginBottom: '0.75rem',
-            }}
-          >
-            Portfolio Assistant
-          </p>
-          <ResumeChat />
-        </motion.div>
       </div>
     </section>
   )
