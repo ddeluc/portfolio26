@@ -3,8 +3,8 @@ export function Tag({ children }) {
     <span
       style={{
         display: 'inline-block',
-        padding: '0.25rem 0.65rem',
-        fontSize: '0.75rem',
+        padding: '0.35rem 0.85rem',
+        fontSize: '0.875rem',
         fontWeight: 500,
         color: 'var(--color-accent-hover)',
         background: 'var(--color-accent-dim)',

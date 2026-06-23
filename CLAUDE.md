@@ -9,7 +9,6 @@ Personal/professional portfolio built with React. Goal: showcase projects, skill
 - **Routing:** React Router v6
 - **Animations:** Framer Motion
 - **Icons:** Lucide React
-- **Deployment:** Vercel (or Netlify)
 
 > Update this section to reflect your actual stack if it differs.
 
