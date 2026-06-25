@@ -1,0 +1,167 @@
+- generic [ref=e4]:
+  - banner [ref=e5]:
+    - generic [ref=e6]:
+      - link "Dante Deluca." [ref=e7] [cursor=pointer]:
+        - /url: "#"
+      - navigation "Main navigation" [ref=e8]:
+        - list [ref=e9]:
+          - listitem [ref=e10]:
+            - link "About" [ref=e11] [cursor=pointer]:
+              - /url: "#about"
+          - listitem [ref=e12]:
+            - link "Skills" [ref=e13] [cursor=pointer]:
+              - /url: "#skills"
+          - listitem [ref=e14]:
+            - link "Experience" [ref=e15] [cursor=pointer]:
+              - /url: "#experience"
+          - listitem [ref=e16]:
+            - link "Contact" [ref=e17] [cursor=pointer]:
+              - /url: "#contact"
+  - main [ref=e18]:
+    - generic [ref=e20]:
+      - paragraph [ref=e21]: AI Solutions Engineer
+      - heading "Dante Deluca" [level=1] [ref=e22]
+      - paragraph [ref=e23]: Building enterprise conversational AI systems, RAG pipelines, and analytics platforms. Currently at Amplix.
+      - generic [ref=e24]:
+        - link "View My Work" [ref=e25] [cursor=pointer]:
+          - /url: "#projects"
+        - link "Resume" [ref=e26] [cursor=pointer]:
+          - /url: /DanteDelucaResume2026.pdf
+          - text: Resume
+          - img [ref=e27]
+    - generic [ref=e31]:
+      - heading "Building AI systems that drive measurable business impact" [level=2] [ref=e32]
+      - generic [ref=e34]:
+        - paragraph [ref=e36]:
+          - text: I'm an AI Solutions Engineer with 3 years of enterprise client-facing experience. I specialize in the full stack of conversational AI — from
+          - strong [ref=e37]: NLU model design in Dialogflow CX
+          - text: and
+          - strong [ref=e38]: speech recognition fine-tuning on Google Cloud
+          - text: ", to the"
+          - strong [ref=e39]: RAG pipelines
+          - text: and KPI dashboards that demonstrate measurable ROI to stakeholders. I've led end-to-end deployments across multiple enterprise verticals, combining deep technical delivery with the client-facing skills to take a solution from discovery to production.
+        - generic [ref=e40]:
+          - generic [ref=e41]:
+            - generic [ref=e42]:
+              - generic [ref=e43]: 3+
+              - generic [ref=e44]: Years Experience
+            - generic [ref=e45]:
+              - generic [ref=e46]: 25%
+              - generic [ref=e47]: Automation Coverage Lift
+            - generic [ref=e48]:
+              - generic [ref=e49]: 65%
+              - generic [ref=e50]: Speech Accuracy Improvement
+            - generic [ref=e51]:
+              - generic [ref=e52]: 22%
+              - generic [ref=e53]: Customer Engagement Increase
+          - generic [ref=e54]:
+            - generic [ref=e55]: 🎓
+            - generic [ref=e56]:
+              - generic [ref=e57]: NVIDIA Deep Learning Institute
+              - generic [ref=e58]: Building RAG Agents with LLMs
+    - generic [ref=e60]:
+      - heading "Technical expertise" [level=2] [ref=e61]
+      - generic [ref=e63]:
+        - generic [ref=e64]:
+          - heading "Conversational AI" [level=3] [ref=e65]
+          - paragraph [ref=e66]: Design and deploy NLU-powered virtual agents that automate enterprise customer interactions at scale.
+          - generic [ref=e67]:
+            - generic [ref=e68]: Dialogflow CX
+            - generic [ref=e69]: NLP
+            - generic [ref=e70]: LLM Integration
+            - generic [ref=e71]: Prompt Engineering
+            - generic [ref=e72]: RAG
+        - generic [ref=e73]:
+          - heading "Data & Analytics" [level=3] [ref=e74]
+          - paragraph [ref=e75]: Build KPI pipelines and Looker dashboards that turn raw call data into decisions executives act on.
+          - generic [ref=e76]:
+            - generic [ref=e77]: Python
+            - generic [ref=e78]: BigQuery
+            - generic [ref=e79]: SQL
+            - generic [ref=e80]: LangChain
+            - generic [ref=e81]: FastAPI
+        - generic [ref=e82]:
+          - heading "Engineering & Delivery" [level=3] [ref=e83]
+          - paragraph [ref=e84]: Ship production-ready integrations and applications with modern web and cloud tooling.
+          - generic [ref=e85]:
+            - generic [ref=e86]: React
+            - generic [ref=e87]: Docker
+            - generic [ref=e88]: RESTful APIs
+            - generic [ref=e89]: JavaScript
+            - generic [ref=e90]: Node.js
+    - generic [ref=e92]:
+      - heading "Professional experience" [level=2] [ref=e93]
+      - generic [ref=e95]:
+        - generic [ref=e96]:
+          - generic [ref=e97]:
+            - generic [ref=e98]: Aug 2023 — Present
+            - generic [ref=e99]: Current
+          - generic [ref=e100]:
+            - generic [ref=e105]:
+              - heading "AI Solutions Engineer" [level=3] [ref=e106]
+              - paragraph [ref=e107]: Amplix · Boston, MA
+            - list [ref=e108]:
+              - listitem [ref=e109]:
+                - generic [ref=e110]: •
+                - text: Fine-tuned acoustic and language models in Google Cloud Speech-to-Text, cutting error rates by 15% and boosting recognition accuracy by 65%.
+              - listitem [ref=e111]:
+                - generic [ref=e112]: •
+                - text: Delivered KPI dashboards via Google Looker Studio that improved caller retention by 20% and gave enterprise clients real-time visibility into automation performance.
+              - listitem [ref=e113]:
+                - generic [ref=e114]: •
+                - text: Built NLU-based Intelligent Virtual Agents with Dialogflow CX and Python, increasing automation coverage for customer inquiries by 25% across multiple enterprise verticals.
+              - listitem [ref=e115]:
+                - generic [ref=e116]: •
+                - text: Evaluated CSAT scores and NLU accuracy metrics to continuously refine LLM and chatbot responses — driving a 15% rise in customer satisfaction and 22% increase in engagement.
+              - listitem [ref=e117]:
+                - generic [ref=e118]: •
+                - text: Led pre-sales technical consultation and solution design using RESTful API integrations and Dialogflow prototypes, accelerating client onboarding by 25%.
+        - generic [ref=e119]:
+          - generic [ref=e121]: May 2021 — Nov 2021
+          - generic [ref=e122]:
+            - generic [ref=e126]:
+              - heading "QA Automation Engineer Intern" [level=3] [ref=e127]
+              - paragraph [ref=e128]: J.D. Power AutoData Solutions · London, ON
+            - list [ref=e129]:
+              - listitem [ref=e130]:
+                - generic [ref=e131]: •
+                - text: Created and executed automated test scripts for webservices and RESTful APIs, improving regression coverage across the data pipeline.
+              - listitem [ref=e132]:
+                - generic [ref=e133]: •
+                - text: Collaborated with cross-functional development teams to identify, triage, and resolve Jira tickets, contributing to faster release cycles.
+    - generic [ref=e135]:
+      - heading "Get in touch" [level=2] [ref=e136]
+      - generic [ref=e138]:
+        - generic [ref=e139]:
+          - paragraph [ref=e140]: I'm open to new opportunities — whether it's a full-time role, a consulting engagement, or a collaborative project. If you're building something with AI and need an engineer who can bridge the gap between research and production, let's talk.
+          - generic [ref=e141]:
+            - link "LinkedIn" [ref=e142] [cursor=pointer]:
+              - /url: https://www.linkedin.com/in/danterdeluca
+              - img [ref=e144]
+              - text: LinkedIn
+            - link "GitHub" [ref=e148] [cursor=pointer]:
+              - /url: https://github.com/ddeluc
+              - img [ref=e150]
+              - text: GitHub
+            - link "Email" [ref=e153] [cursor=pointer]:
+              - /url: mailto:dante.deluca.dev@gmail.com
+              - img [ref=e155]
+              - text: Email
+        - generic [ref=e159]:
+          - generic [ref=e160]:
+            - generic [ref=e161]: Name
+            - textbox "Name" [ref=e162]:
+              - /placeholder: Your name
+          - generic [ref=e163]:
+            - generic [ref=e164]: Email
+            - textbox "Email" [ref=e165]:
+              - /placeholder: you@company.com
+          - generic [ref=e166]:
+            - generic [ref=e167]: Message
+            - textbox "Message" [ref=e168]:
+              - /placeholder: Tell me about your project...
+          - button "Send message" [ref=e169] [cursor=pointer]:
+            - text: Send message
+            - img [ref=e170]
+  - contentinfo [ref=e173]:
+    - paragraph [ref=e175]: © 2026 Dante Deluca - Built with React & Vite
