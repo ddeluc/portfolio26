@@ -8,30 +8,21 @@ export function Projects() {
   return (
     <section id="projects" className="section anchor-offset">
       <div className="container">
-        <motion.p
-          className="section-label"
-          initial={{ opacity: 0, y: 16 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: '-80px' }}
-          transition={{ duration: 0.5 }}
-        >
-          Projects
-        </motion.p>
         <motion.h2
           className="section-title"
           initial={{ opacity: 0, y: 16 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-80px' }}
-          transition={{ duration: 0.5, delay: 0.05 }}
+          transition={{ duration: 0.5 }}
         >
-          Things I've built
+          Selected work
         </motion.h2>
         <motion.div
           className="section-divider"
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
-          transition={{ duration: 0.5, delay: 0.1 }}
+          transition={{ duration: 0.5, delay: 0.05 }}
         />
 
         <div

@@ -3,5 +3,8 @@
     "allow": [
       "Bash(npx playwright *)"
     ]
+  },
+  "skillOverrides": {
+    "frontend-design": "off"
   }
 }

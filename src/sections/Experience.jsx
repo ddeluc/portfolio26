@@ -5,30 +5,21 @@ export function Experience() {
   return (
     <section id="experience" className="section anchor-offset">
       <div className="container">
-        <motion.p
-          className="section-label"
-          initial={{ opacity: 0, y: 16 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: '-80px' }}
-          transition={{ duration: 0.5 }}
-        >
-          Experience
-        </motion.p>
         <motion.h2
           className="section-title"
           initial={{ opacity: 0, y: 16 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-80px' }}
-          transition={{ duration: 0.5, delay: 0.05 }}
+          transition={{ duration: 0.5 }}
         >
-          Work history
+          Professional experience
         </motion.h2>
         <motion.div
           className="section-divider"
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
-          transition={{ duration: 0.5, delay: 0.1 }}
+          transition={{ duration: 0.5, delay: 0.05 }}
         />
 
         <div style={{ maxWidth: '780px' }}>
@@ -146,8 +137,8 @@ export function Experience() {
                     listStyle: 'none',
                     display: 'flex',
                     flexDirection: 'column',
-                    gap: '0.6rem',
-                    paddingLeft: '1.625rem',
+                    gap: '0.7rem',
+                    paddingLeft: '1.5rem',
                   }}
                 >
                   {exp.achievements.map((item, j) => (
@@ -158,17 +149,16 @@ export function Experience() {
                         color: 'var(--color-muted-light)',
                         lineHeight: 1.7,
                         position: 'relative',
-                        paddingLeft: '0',
                       }}
                     >
                       <span
                         style={{
-                          color: 'var(--color-accent)',
-                          marginRight: '0.6rem',
-                          fontWeight: 700,
+                          position: 'absolute',
+                          left: '-1.5rem',
+                          color: 'var(--color-muted)',
                         }}
                       >
-                        –
+                        •
                       </span>
                       {item}
                     </li>

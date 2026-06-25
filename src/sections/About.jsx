@@ -18,18 +18,18 @@ export function About() {
   return (
     <section id="about" className="section anchor-offset">
       <div className="container">
-        <motion.p className="section-label" {...fadeInUp}>About</motion.p>
-        <motion.h2 className="section-title" {...fadeInUp} transition={{ delay: 0.05, duration: 0.55 }}>
-          Turning AI capabilities into real business outcomes
+        <motion.h2 className="section-title" {...fadeInUp}>
+          Building AI systems that drive measurable business impact
         </motion.h2>
-        <motion.div className="section-divider" {...fadeInUp} transition={{ delay: 0.1, duration: 0.55 }} />
+        <motion.div className="section-divider" {...fadeInUp} transition={{ delay: 0.05, duration: 0.55 }} />
 
         <div
           style={{
             display: 'grid',
-            gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
-            gap: '3rem',
+            gridTemplateColumns: '1fr 1fr',
+            gap: '4rem',
             alignItems: 'start',
+            maxWidth: '1100px',
           }}
         >
           {/* Bio */}
@@ -44,38 +44,16 @@ export function About() {
                 fontSize: '1.05rem',
                 color: 'var(--color-muted-light)',
                 lineHeight: 1.8,
-                marginBottom: '1.25rem',
               }}
             >
-              I'm an AI Solutions Engineer with 3 years of hands-on experience designing and deploying
-              AI-driven automation solutions for enterprise clients. My work spans the full
-              lifecycle — from technical discovery and proof-of-concept to production deployments
-              that operate at scale.
-            </p>
-            <p
-              style={{
-                fontSize: '1.05rem',
-                color: 'var(--color-muted-light)',
-                lineHeight: 1.8,
-                marginBottom: '1.25rem',
-              }}
-            >
-              I specialize in building <strong style={{ color: 'var(--color-text)' }}>NLU-based Intelligent Virtual Agents</strong> with
-              Dialogflow CX, fine-tuning <strong style={{ color: 'var(--color-text)' }}>speech recognition models</strong> on Google Cloud,
-              and constructing <strong style={{ color: 'var(--color-text)' }}>RAG pipelines</strong> with LangChain and Python. I translate
-              complex AI capabilities into measurable outcomes — automation rates, CSAT scores,
-              and KPI dashboards that executives can act on.
-            </p>
-            <p
-              style={{
-                fontSize: '1.05rem',
-                color: 'var(--color-muted-light)',
-                lineHeight: 1.8,
-              }}
-            >
-              I hold a <strong style={{ color: 'var(--color-text)' }}>Bachelor of Engineering in Computer Software</strong> from the
-              University of Western Ontario, and a certification in{' '}
-              <strong style={{ color: 'var(--color-text)' }}>Building RAG Agents with LLMs</strong> from NVIDIA's Deep Learning Institute.
+              I'm an AI Solutions Engineer with 3 years of enterprise client-facing experience.
+              I specialize in the full stack of conversational AI — from{' '}
+              <strong style={{ color: 'var(--color-text)' }}>NLU model design in Dialogflow CX</strong> and{' '}
+              <strong style={{ color: 'var(--color-text)' }}>speech recognition fine-tuning on Google Cloud</strong>,
+              to the <strong style={{ color: 'var(--color-text)' }}>RAG pipelines</strong> and KPI dashboards
+              that demonstrate measurable ROI to stakeholders. I've led end-to-end deployments
+              across multiple enterprise verticals, combining deep technical delivery with the
+              client-facing skills to take a solution from discovery to production.
             </p>
           </motion.div>
 

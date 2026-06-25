@@ -13,7 +13,7 @@ export function Card({ children, style: extraStyle = {} }) {
         borderRadius: 'var(--radius-lg)',
         padding: '1.75rem',
         transition: 'border-color var(--transition), box-shadow var(--transition)',
-        boxShadow: hovered ? '0 0 0 1px var(--color-accent-dim)' : 'none',
+        boxShadow: hovered ? '0 8px 16px rgba(59, 130, 246, 0.12)' : 'none',
         ...extraStyle,
       }}
     >

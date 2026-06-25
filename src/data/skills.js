@@ -1,29 +1,20 @@
 export const skillGroups = [
   {
-    id: 'languages',
-    label: 'Languages & Databases',
-    skills: ['Python', 'SQL', 'JavaScript', 'BigQuery'],
+    id: 'conversational-ai',
+    area: 'Conversational AI',
+    description: 'Design and deploy NLU-powered virtual agents that automate enterprise customer interactions at scale.',
+    tools: ['Dialogflow CX', 'NLP', 'LLM Integration', 'Prompt Engineering', 'RAG'],
   },
   {
-    id: 'frameworks',
-    label: 'Frameworks & Tools',
-    skills: [
-      'LangChain',
-      'FastAPI',
-      'RESTful APIs',
-      'Docker',
-      'React',
-    ],
+    id: 'data-analytics',
+    area: 'Data & Analytics',
+    description: 'Build KPI pipelines and Looker dashboards that turn raw call data into decisions executives act on.',
+    tools: ['Python', 'BigQuery', 'SQL', 'LangChain', 'FastAPI'],
   },
   {
-    id: 'ai',
-    label: 'AI & Machine Learning',
-    skills: [
-      'Retrieval-Augmented Generation (RAG)',
-      'Dialogflow CX',
-      'Prompt Engineering',
-      'NLP',
-      'LLM Integration',
-    ],
+    id: 'engineering',
+    area: 'Engineering & Delivery',
+    description: 'Ship production-ready integrations and applications with modern web and cloud tooling.',
+    tools: ['React', 'Docker', 'RESTful APIs', 'JavaScript', 'Node.js'],
   },
 ]

@@ -6,11 +6,10 @@ const NAV_LINKS = [
   { label: 'About', href: '#about' },
   { label: 'Skills', href: '#skills' },
   { label: 'Experience', href: '#experience' },
-  { label: 'Projects', href: '#projects' },
   { label: 'Contact', href: '#contact' },
 ]
 
-const SECTION_IDS = ['about', 'skills', 'experience', 'projects', 'contact']
+const SECTION_IDS = ['about', 'skills', 'experience', 'contact']
 
 export function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false)
@@ -24,9 +23,10 @@ export function Navbar() {
         left: 0,
         right: 0,
         zIndex: 50,
-        background: 'rgba(10,10,10,0.85)',
-        backdropFilter: 'blur(12px)',
-        borderBottom: '1px solid var(--color-border-subtle)',
+        background: 'rgba(10,10,10,0.25)',
+        backdropFilter: 'blur(16px)',
+        WebkitBackdropFilter: 'blur(16px)',
+        borderBottom: '1px solid rgba(255,255,255,0.04)',
       }}
     >
       <div
@@ -43,12 +43,12 @@ export function Navbar() {
           style={{
             fontWeight: 700,
             fontSize: '1rem',
-            color: 'var(--color-text)',
+            color: 'white',
             textDecoration: 'none',
             letterSpacing: '-0.01em',
           }}
         >
-          Dante<span style={{ color: 'var(--color-accent)' }}>.</span>
+          Dante Deluca<span style={{ color: 'var(--color-accent)' }}>.</span>
         </a>
 
         {/* Desktop nav */}

@@ -8,7 +8,7 @@ export function Tag({ children }) {
         fontWeight: 500,
         color: 'var(--color-accent-hover)',
         background: 'var(--color-accent-dim)',
-        border: '1px solid rgba(99,102,241,0.25)',
+        border: '1px solid rgba(59, 130, 246, 0.25)',
         borderRadius: 'var(--radius-sm)',
         letterSpacing: '0.01em',
         whiteSpace: 'nowrap',

@@ -7,21 +7,12 @@ export function Skills() {
   return (
     <section id="skills" className="section anchor-offset">
       <div className="container">
-        <motion.p
-          className="section-label"
-          initial={{ opacity: 0, y: 16 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: '-80px' }}
-          transition={{ duration: 0.5 }}
-        >
-          Skills
-        </motion.p>
         <motion.h2
           className="section-title"
           initial={{ opacity: 0, y: 16 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-80px' }}
-          transition={{ duration: 0.5, delay: 0.05 }}
+          transition={{ duration: 0.5 }}
         >
           Technical expertise
         </motion.h2>
@@ -30,43 +21,55 @@ export function Skills() {
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
-          transition={{ duration: 0.5, delay: 0.1 }}
+          transition={{ duration: 0.5, delay: 0.05 }}
         />
 
         <div
           style={{
             display: 'grid',
-            gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
-            gap: '1.25rem',
+            gridTemplateColumns: 'repeat(2, 1fr)',
+            gap: '2rem',
+            maxWidth: '1100px',
           }}
         >
           {skillGroups.map((group, i) => (
             <motion.div
               key={group.id}
-              initial={{ opacity: 0, y: 24 }}
+              initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '-60px' }}
-              transition={{ duration: 0.5, delay: i * 0.1 }}
+              transition={{ duration: 0.5, delay: i * 0.08 }}
+              style={{
+                paddingBottom: '2rem',
+                borderBottom: '1px solid var(--color-border-subtle)',
+              }}
             >
-              <Card>
-                <h3
-                  style={{
-                    fontSize: '0.8rem',
-                    fontWeight: 600,
-                    letterSpacing: '0.1em',
-                    textTransform: 'uppercase',
-                    color: 'var(--color-accent)',
-                    marginBottom: '1.25rem',
-                  }}
-                >
-                  {group.label}
-                </h3>
-                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
-                  {group.skills.map((skill) => (
-                    <Tag key={skill}>{skill}</Tag>
-                  ))}
-                </div>
-              </Card>
+              <h3
+                style={{
+                  fontSize: '0.9rem',
+                  fontWeight: 700,
+                  letterSpacing: '-0.01em',
+                  color: 'var(--color-text)',
+                  marginBottom: '0.5rem',
+                }}
+              >
+                {group.area}
+              </h3>
+              <p
+                style={{
+                  fontSize: '0.875rem',
+                  color: 'var(--color-muted)',
+                  lineHeight: 1.6,
+                  marginBottom: '1rem',
+                }}
+              >
+                {group.description}
+              </p>
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
+                {group.tools.map((tool) => (
+                  <Tag key={tool}>{tool}</Tag>
+                ))}
+              </div>
             </motion.div>
           ))}
         </div>
